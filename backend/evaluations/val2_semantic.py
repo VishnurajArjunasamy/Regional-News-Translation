@@ -3,7 +3,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 from config import SEMANTIC_THRESHOLD
 import numpy as np
 
-_model = SentenceTransformer("sentence-transformers/LaBSE", device="mps")
+_model = SentenceTransformer("sentence-transformers/LaBSE", device="cuda:0")
 
 
 def validate_semantic(english_text: str, translated_text: str) -> dict:

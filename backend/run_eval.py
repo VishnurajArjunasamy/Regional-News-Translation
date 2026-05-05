@@ -10,8 +10,12 @@ OUTPUT_DIR       = "outputs/eval"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 LANG_FILES = {
+    "Tamil": "Tamil_translations.json",
     "Telugu":  "Telugu_translations.json",
-    "Bengali": "Bengali_translations.json"
+    "Kannada": "Kannada_translations.json",
+    "Marathi": "Marathi_translations.json",
+    "Bengali": "Bengali_translations.json",
+
 }
 
 LENGTH_RATIO_MIN = 0.5

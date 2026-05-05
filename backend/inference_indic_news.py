@@ -9,8 +9,8 @@ OUTPUT_DIR = "outputs/translations"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 LANGUAGES = {
-    # "Telugu":  "Telugu",
-    # "Bengali": "Bengali",
+    "Telugu":  "Telugu",
+    "Bengali": "Bengali",
     "Tamil":"Tamil",
     "Kannada":"Kannada",
     "Marathi":"Marathi"

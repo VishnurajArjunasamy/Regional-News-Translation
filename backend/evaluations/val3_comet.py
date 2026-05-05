@@ -28,9 +28,9 @@ def validate_comet_batch(records: list[dict]) -> list[dict]:
     ]
     output = _comet_model.predict(
         data,
-        batch_size=32,    # tune based on your RAM
-        gpus=0,
-        num_workers=1
+        batch_size=8,  
+        gpus=1,
+        num_workers=2
     )
     return [
         {
