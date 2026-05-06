@@ -1,2 +1,7 @@
 .venv
 .env
+
+
+backend/outputs/**/*.json
+backend/outputs-old
+

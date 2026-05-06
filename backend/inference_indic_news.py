@@ -55,8 +55,8 @@ def translate_with_retry(text: str, lang_name: str) -> tuple[str, bool]:
     return "[Translation failed: max retries exceeded]", True
 
 
-def load_english_lpc(n: int = N_SAMPLES) -> pd.DataFrame:
-    path = os.path.join(BASE_PATH, "English", "LPC", "English_LPC_Test.csv")
+def load_english_shc(n: int = N_SAMPLES) -> pd.DataFrame:
+    path = os.path.join(BASE_PATH, "English", "SHC", "English_SHC_Test.csv")
     df   = pd.read_csv(path)
     df.columns = [c.lower().strip() for c in df.columns]
 
@@ -71,7 +71,7 @@ def load_english_lpc(n: int = N_SAMPLES) -> pd.DataFrame:
     df = df[df["text"].apply(lambda x: len(str(x).split()) >= 5)]
     df = df.head(n).reset_index(drop=True)
 
-    print(f"  Loaded {len(df)} valid English LPC samples")
+    print(f"  Loaded {len(df)} valid English SHC samples")
     return df
 
 
@@ -137,7 +137,7 @@ def translate_to_language(lang_name: str, df: pd.DataFrame) -> list[dict]:
 
 def main():
     print("=" * 55)
-    print("IndicNews English LPC → Regional (Gemini TIER 1)")
+    print("IndicNews English SHC → Regional (Gemini TIER 1)")
     print(f"Languages   : {list(LANGUAGES.keys())}")
     print(f"Samples     : {N_SAMPLES} per language")
     print(f"Total calls : {N_SAMPLES * len(LANGUAGES)}")
@@ -147,8 +147,8 @@ def main():
     print(f"Retry policy: up to {MAX_RETRIES} retries with backoff {RETRY_DELAYS}s")
     print("=" * 55)
 
-    print("\nLoading English LPC...")
-    en_df = load_english_lpc()
+    print("\nLoading English SHC...")
+    en_df = load_english_shc()
 
     all_results = {}
     for lang_name in LANGUAGES:

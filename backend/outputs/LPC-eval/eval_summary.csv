@@ -1,0 +1,6 @@
+Language,Cat Acc (%),Len Ratio Avg,Len Pass (%),COMET Avg,COMET Pass (%),Total
+Bengali,3.2,1.834,98.6,0.765,77.2,500
+Kannada,1.6,1.415,99.6,0.761,76.2,500
+Marathi,5.2,1.219,99.6,0.67,44.2,500
+Tamil,2.2,1.16,100.0,0.739,71.8,500
+Telugu,1.8,1.011,100.0,0.732,68.4,500

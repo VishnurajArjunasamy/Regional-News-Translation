@@ -9,12 +9,28 @@ MODEL_NAME = "gemini-2.5-flash"
 MAX_TEXT_LENGTH = 5000
 MAX_WORD_COUNT = 800
 
+
 RSS_FEEDS = {
-    "The Hindu":        "https://www.thehindu.com/feeder/default.rss",
-    "NDTV":             "https://feeds.feedburner.com/ndtvnews-top-stories",
-    "Indian Express":   "https://indianexpress.com/feed/",
+    "The Hindu":      "https://www.thehindu.com/feeder/default.rss",
+    "NDTV":           "https://feeds.feedburner.com/ndtvnews-india-news",
+    "Indian Express": "https://indianexpress.com/feed/",
 }
 
-LANGUAGES = ["Tamil", "Telugu", "Kannada", "Marathi", "Bengali"]
+CATEGORIES = [
+    "All",
+    "Politics",
+    "Sports",
+    "Technology",
+    "Business",
+    "Entertainment",
+    "Health",
+    "Science",
+    "Crime",
+    "International",
+    "Environment",
+]
 
-CATEGORIES = ["All", "Politics", "Sports", "Technology", "Business", "Entertainment", "India", "World"]
+# labels passed to BART MNLI (excludes "All")
+CLASSIFY_LABELS = CATEGORIES[1:]
+
+LANGUAGES = ["Tamil", "Telugu", "Kannada", "Marathi", "Bengali"]
